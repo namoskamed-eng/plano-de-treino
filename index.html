@@ -124,7 +124,7 @@
   .trackers{display:grid; grid-template-columns:1fr 1fr; gap:10px; margin:12px 18px 0;}
   .tracker{border-radius:24px; padding:14px; display:flex; flex-direction:column; gap:6px;}
   .tracker-cardio{background:var(--info); color:var(--info-ink);}
-  .tracker-abdomen{background:var(--card-light); color:var(--card-light-ink);}
+  .tracker-abdomen{background:var(--accent); color:#fff;}
   .tracker h3{font-size:13px; margin:0; font-family:var(--font-display); font-weight:700;}
   .tracker p{font-size:11.5px; margin:0; line-height:1.4; opacity:.7;}
   .tracker-row{display:flex; align-items:center; justify-content:space-between; margin-top:6px;}
@@ -135,7 +135,7 @@
     line-height:1;
   }
   .tracker-cardio .ring-inner{background:var(--info); color:var(--info-ink);}
-  .tracker-abdomen .ring-inner{background:var(--card-light); color:var(--card-light-ink);}
+  .tracker-abdomen .ring-inner{background:var(--accent); color:#fff;}
   .ring-inner small{font-weight:600; opacity:.7; font-size:8px;}
   .stepper{display:flex; gap:6px;}
   .stepper button{
@@ -143,7 +143,7 @@
     font-family:var(--font-mono); font-size:14px; cursor:pointer; font-weight:700;
   }
   .tracker-cardio .stepper button{background:rgba(27,32,80,.14); color:var(--info-ink);}
-  .tracker-abdomen .stepper button{background:rgba(0,0,0,.08); color:var(--card-light-ink);}
+  .tracker-abdomen .stepper button{background:rgba(255,255,255,.2); color:#fff;}
 
   /* tabs */
   .tabs{
@@ -792,8 +792,8 @@
   }
   function trackerHtml(key, def, count){
     var pct = Math.round((count/def.target)*100);
-    var ringFg = key==='cardio' ? 'var(--info-ink)' : 'var(--accent)';
-    var ringTrack = key==='cardio' ? 'rgba(27,32,80,.15)' : 'rgba(0,0,0,.08)';
+    var ringFg = key==='cardio' ? 'var(--info-ink)' : '#fff';
+    var ringTrack = key==='cardio' ? 'rgba(27,32,80,.15)' : 'rgba(255,255,255,.28)';
     return '<div class="tracker tracker-'+key+'">'+
       '<h3>'+def.label+'</h3>'+
       '<p>'+def.detail+'</p>'+
