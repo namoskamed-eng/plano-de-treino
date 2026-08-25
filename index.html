@@ -4,38 +4,24 @@
 <meta name="apple-mobile-web-app-title" content="Treino">
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&display=swap" rel="stylesheet">
 <title>Plano de Treino</title>
 <style>
   :root{
-    --bg:#131419; --surface:#1C1E25; --surface-2:#262933; --border:#363A46;
-    --text:#ECE9E2; --text-dim:#9A9DA8;
-    --accent:#FF6B45; --accent-ink:#1A1207;
-    --success:#5FC282; --success-bg:#1C3327; --success-ink:#0B1F12;
-    --danger:#FF6B66; --danger-ink:#2B0806;
-    --warn:#E8B339; --warn-bg:#3A2F14;
+    --bg:#0D0E12; --surface:#1A1B21; --surface-2:#232530; --border:#3A3D4A;
+    --text:#F3F1EA; --text-dim:#9BA0AC;
+    --accent:#FF4B1F; --accent-ink:#1A0800;
+    --success:#4ADE80; --success-bg:#152A1C; --success-ink:#04170B;
+    --danger:#FF4136; --danger-ink:#2B0300;
+    --warn:#F5B400; --warn-bg:#332507;
     --radius:14px;
-    --font-display:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",sans-serif;
+    --stripe:repeating-linear-gradient(135deg, var(--accent) 0 10px, var(--bg) 10px 20px);
+    --font-display:"Big Shoulders Display",-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",sans-serif;
     --font-body:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",sans-serif;
     --font-mono:ui-monospace,"SF Mono","Cascadia Code",Menlo,Consolas,monospace;
     color-scheme: dark;
-  }
-  :root[data-theme="dark"]{
-    --bg:#131419; --surface:#1C1E25; --surface-2:#262933; --border:#363A46;
-    --text:#ECE9E2; --text-dim:#9A9DA8;
-    --accent:#FF6B45; --accent-ink:#1A1207;
-    --success:#5FC282; --success-bg:#1C3327; --success-ink:#0B1F12;
-    --danger:#FF6B66; --danger-ink:#2B0806;
-    --warn:#E8B339; --warn-bg:#3A2F14;
-    color-scheme: dark;
-  }
-  :root[data-theme="light"]{
-    --bg:#F5F1E8; --surface:#FFFFFF; --surface-2:#ECE6D8; --border:#DCD4C0;
-    --text:#201E1B; --text-dim:#726C5E;
-    --accent:#FF5A34; --accent-ink:#1A1207;
-    --success:#3F9160; --success-bg:#E4F1E6; --success-ink:#F5FFF8;
-    --danger:#D9463F; --danger-ink:#FFF6F5;
-    --warn:#B8791A; --warn-bg:#F7ECD6;
-    color-scheme: light;
   }
 
   *{box-sizing:border-box;}
@@ -49,18 +35,22 @@
   /* header */
   header.top{
     position:sticky; top:0; z-index:20; background:var(--bg);
-    padding:18px 18px 12px; border-bottom:1px solid var(--border);
+    padding:22px 18px 18px;
+  }
+  header.top::after{
+    content:""; position:absolute; left:0; right:0; bottom:0; height:6px;
+    background:var(--stripe);
   }
   .titlebar{display:flex; align-items:baseline; justify-content:space-between; gap:8px;}
   h1{
-    font-family:var(--font-display); font-weight:800; text-transform:uppercase;
-    letter-spacing:-0.01em; font-size:19px; margin:0;
-    display:flex; align-items:center; gap:8px;
+    font-family:var(--font-display); font-weight:900; text-transform:uppercase;
+    letter-spacing:-0.01em; font-size:36px; line-height:0.82; margin:0;
+    display:flex; align-items:center; gap:10px;
   }
-  .brand-mark{width:22px; height:13px; flex:none; fill:var(--accent);}
+  .brand-mark{width:30px; height:18px; flex:none; fill:var(--accent);}
   .eyebrow{
     font-family:var(--font-mono); font-size:11px; letter-spacing:0.08em;
-    text-transform:uppercase; color:var(--text-dim); margin:0 0 2px;
+    text-transform:uppercase; color:var(--text-dim); margin:0 0 4px;
   }
   .info-btn{
     background:none; border:1px solid var(--border); color:var(--text-dim);
@@ -91,7 +81,7 @@
   /* cycle card */
   .cycle-card{
     margin:14px 18px 0; background:var(--surface); border:1px solid var(--border);
-    border-radius:var(--radius); padding:14px;
+    border-top:4px solid var(--accent); border-radius:var(--radius); padding:14px;
   }
   .week-nav{display:flex; align-items:center; justify-content:center; gap:12px; margin-bottom:10px;}
   .week-nav-btn{
@@ -157,18 +147,19 @@
 
   /* tabs */
   .tabs{
-    display:flex; gap:6px; margin:16px 18px 0; position:sticky; top:64px; z-index:15;
+    display:flex; gap:6px; margin:16px 18px 0; position:sticky; top:107px; z-index:15;
     background:var(--bg); padding:6px 0;
   }
   .tab{
     flex:1; padding:9px 0; text-align:center; border-radius:9px; border:1px solid var(--border);
+    border-bottom:3px solid var(--border);
     background:var(--surface); font-family:var(--font-mono); font-weight:700; font-size:13px;
     color:var(--text-dim); cursor:pointer;
   }
-  .tab.active{background:var(--text); color:var(--bg); border-color:var(--text);}
+  .tab.active{background:var(--text); color:var(--bg); border-color:var(--text); border-bottom-color:var(--accent);}
 
   .day-heading{margin:14px 18px 4px; display:flex; align-items:baseline; gap:8px;}
-  .day-heading h2{font-family:var(--font-display); text-transform:uppercase; font-size:15px; margin:0; letter-spacing:0.01em;}
+  .day-heading h2{font-family:var(--font-display); font-weight:800; text-transform:uppercase; font-size:24px; margin:0; letter-spacing:-0.01em; line-height:0.9;}
   .day-heading span{font-size:11px; color:var(--text-dim); font-family:var(--font-mono);}
 
   /* exercise cards */
