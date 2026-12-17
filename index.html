@@ -422,53 +422,60 @@
 
   var DAYS = {
     A: {title:'Upper', exercises:[
-      {name:'Puxada aberta pegada pronada', series:'1 A / 1 P / 2 T', reps:'12 a 15 / 4 a 6 / 2 de 8 a 10', rest:'02:30'},
-      {name:'Remada curvada barra livre', series:'1 P / 2 T', reps:'4 a 6 / 8 a 10 / 6 a 8', rest:'02:30', method:'P.C'},
-      {name:'Supino inclinado máquina', series:'1 A / 1 P / 2 T', reps:'12 a 15 / 4 a 6 / 8 a 10 / 6 a 8', rest:'02:30', method:'P.C'},
-      {name:'Crucifixo reto máquina', series:'1 P / 2 T', reps:'4 a 6 / 2 de 8 a 10', rest:'02:30', method:'P.C — pico de contração de 2 segs'},
-      {name:'Desenvolvimento halter', series:'3 T', reps:'10 a 12 / 2 de 8 a 10', rest:'01:30', method:'P.C'},
-      {name:'Elevação lateral cross over polia', series:'3 T', reps:'10 a 12 / 2 de 8 a 10', rest:'01:30', method:'P.C — polia na altura do joelho'},
-      {name:'Tríceps corda cross over', series:'3 T', reps:'10 a 12 / 2 de 8 a 10', rest:'01:30', method:'P.C'}
+      {name:'Pulldown barra W cross over', series:'1 A / 1 P / 3 T', reps:'12 a 15 / 4 a 6 / 10 a 12 / 2 de 8 a 10', rest:'02:30', method:'P.C — pico de contração de 2 segs'},
+      {name:'Remada baixa triângulo', series:'1 P / 3 T', reps:'4 a 6 / 2 de 8 a 10 / 6 a 8', rest:'02:30', method:'P.C'},
+      {name:'Supino inclinado halter', series:'1 A / 1 P / 3 T', reps:'12 a 15 / 4 a 6 / 10 a 12 / 2 de 8 a 10', rest:'02:30', method:'P.C'},
+      {name:'Cross over polia alta', series:'1 P / 3 T', reps:'4 a 6 / 2 de 8 a 10 / 6 a 8', rest:'02:30', method:'P.C'},
+      {name:'Elevação frontal corda cross over', series:'4 T', reps:'10 a 12 / 2 de 8 a 10 / cluster', rest:'01:30', method:'P.C — última série em cluster set: 18 reps em 3 blocos de 6, com 10s de descanso entre os blocos'},
+      {name:'Elevação lateral halter', series:'3 T', reps:'10 a 12 / 2 de 8 a 10', rest:'01:30', method:'P.C'}
     ]},
     B: {title:'Lower', exercises:[
-      {name:'Adutora', series:'1 A / 1 P / 2 T', reps:'12 a 15 / 4 a 6 / 2 de 8 a 10', rest:'01:30'},
-      {name:'Agachamento smith ou hack', series:'1 A / 1 P / 2 T', reps:'12 a 15 / 4 a 6 / 8 a 10 / 6 a 8', rest:'03:00'},
-      {name:'Legpress', series:'1 P / 2 T', reps:'4 a 6 / 8 a 10 / 6 a 8', rest:'03:00', method:'P.C'},
-      {name:'Extensora', series:'4 T', reps:'10 a 12 / 2 de 8 a 10 / rest-pause', rest:'02:00', method:'P.C — última série em rest-pause: 10 reps · 10s · 5 reps · 10s · 5 reps'},
-      {name:'Búlgaro halter', series:'1 P / 2 T', reps:'4 a 6 / 8 a 10 / 6 a 8', rest:'02:30'},
-      {name:'Cadeira flexora', series:'1 P / 2 T', reps:'4 a 6 / 2 de 8 a 10', rest:'02:00', method:'P.C'}
+      {name:'Adutora', series:'1 A / 1 P / 3 T', reps:'12 a 15 / 4 a 6 / 10 a 12 / 2 de 8 a 10', rest:'01:30', method:'P.C'},
+      {name:'Agachamento sumô máquina ou smith', series:'1 A / 1 P / 3 T', reps:'12 a 15 / 4 a 6 / 2 de 8 a 10 / 6 a 8', rest:'03:00', method:'P.C'},
+      {name:'Legpress (pés mais fechados)', series:'1 P / 3 T', reps:'4 a 6 / 2 de 8 a 10 / 6 a 8', rest:'03:00', method:'P.C — não esticar todo o joelho no final e alongar ao máximo'},
+      {name:'Extensora', series:'4 T', reps:'2 de 10 a 12 / 2 de 8 a 10', rest:'02:00', method:'P.C'},
+      {name:'Stiff halter', series:'1 A / 1 P / 3 T', reps:'12 a 15 / 4 a 6 / 8 a 10 / 2 de 6 a 8', rest:'02:30', method:'P.C'},
+      {name:'Cadeira flexora', series:'1 P / 3 T', reps:'4 a 6 / 10 a 12 / 2 de 8 a 10', rest:'02:00', method:'P.C'}
     ]},
     C: {title:'Costas / Bíceps', exercises:[
-      {name:'Puxada triângulo', series:'1 A / 1 P / 2 T', reps:'12 a 15 / 4 a 6 / 2 de 8 a 10', rest:'02:30'},
-      {name:'Remada máquina pegada neutra unilateral', series:'1 P / 2 T', reps:'4 a 6 / 8 a 10 / 6 a 8', rest:'02:30', method:'P.C'},
-      {name:'Remada máquina pegada aberta', series:'1 P / 2 T', reps:'4 a 6 / 2 de 8 a 10', rest:'02:30', method:'P.C'},
-      {name:'Pulldown barra cross over', series:'3 T', reps:'10 a 12 / 2 de 8 a 10', rest:'02:00', method:'P.C — pico de contração de 2 segs'},
-      {name:'Rosca scott máquina', series:'3 T', reps:'10 a 12 / 2 de 8 a 10', rest:'01:30'},
-      {name:'Rosca martelo corda cross over', series:'3 T', reps:'10 a 12 / 2 de 8 a 10', rest:'01:30'},
-      {name:'Crucifixo invertido máquina', series:'3 T', reps:'10 a 12 / 2 de 8 a 10', rest:'01:30', method:'P.C'}
+      {name:'Puxada aberta pegada neutra', series:'1 A / 1 P / 3 T', reps:'12 a 15 / 4 a 6 / 2 de 8 a 10 / 6 a 8', rest:'02:30', method:'P.C'},
+      {name:'Remada serrote halter', series:'1 P / 3 T', reps:'4 a 6 / 2 de 8 a 10 / 6 a 8', rest:'02:30', method:'P.C'},
+      {name:'Remada baixa pegada aberta pronada', series:'1 P / 3 T', reps:'4 a 6 / 2 de 8 a 10 / 6 a 8', rest:'02:00', method:'P.C'},
+      {name:'Rosca alternada banco 45° unilateral', series:'3 T', reps:'10 a 12 / 2 de 8 a 10', rest:'01:30', method:'P.C'},
+      {name:'Rosca barra cross over', series:'3 T', reps:'10 a 12 / 2 de 8 a 10', rest:'01:30', method:'P.C'},
+      {name:'Crucifixo inverso cross over unilateral', series:'4 T', reps:'10 a 12', rest:'01:30', method:'P.C'}
     ]},
     D: {title:'Peito / Tríceps', exercises:[
-      {name:'Supino reto barra livre', series:'1 A / 1 P / 2 T', reps:'12 a 15 / 4 a 6 / 8 a 10 / 6 a 8', rest:'03:00'},
-      {name:'Crucifixo inclinado halter', series:'1 P / 2 T', reps:'4 a 6 / 8 a 10 / 6 a 8', rest:'02:30', method:'P.C'},
-      {name:'Cross over polia alta', series:'1 P / 2 T', reps:'4 a 6 / 2 de 8 a 10', rest:'02:30', method:'P.C'},
-      {name:'Paralela livre', series:'3 T', reps:'até a falha', rest:'02:30'},
-      {name:'Elevação frontal corda cross', series:'3 T', reps:'10 a 12 / 2 de 8 a 10', rest:'01:30', method:'P.C — subir até a altura do queixo'},
-      {name:'Elevação lateral halter', series:'3 T', reps:'10 a 12 / 2 de 8 a 10', rest:'01:30'},
-      {name:'Tríceps testa barra', series:'3 T', reps:'10 a 12 / 2 de 8 a 10', rest:'01:30', method:'P.C'}
+      {name:'Supino reto máquina', series:'1 A / 1 P / 2 T', reps:'12 a 15 / 4 a 6 / 8 a 10 / 6 a 8', rest:'03:00', method:'P.C'},
+      {name:'Cross over polia baixa', series:'1 P / 3 T', reps:'4 a 6 / 10 a 12 / 2 de 8 a 10', rest:'02:30', method:'P.C'},
+      {name:'Supino declinado halter', series:'1 P / 3 T', reps:'4 a 6 / 2 de 8 a 10 / 6 a 8', rest:'02:30', method:'P.C'},
+      {name:'Desenvolvimento máquina', series:'3 T', reps:'10 a 12 / 2 de 8 a 10', rest:'01:30', method:'P.C'},
+      {name:'Elevação lateral halter', series:'3 T', reps:'10 a 12 / 2 de 8 a 10', rest:'01:30', method:'P.C'},
+      {name:'Tríceps corda cross over', series:'3 T', reps:'10 a 12 / 2 de 8 a 10', rest:'01:30', method:'P.C'}
     ]},
     E: {title:'Lower', exercises:[
-      {name:'Abdutora', series:'1 A / 1 P / 2 T', reps:'12 a 15 / 4 a 6 / 2 de 8 a 10', rest:'01:30'},
-      {name:'Elevação pélvica máquina ou barra livre', series:'1 A / 1 P / 2 T', reps:'12 a 15 / 4 a 6 / 8 a 10 / 6 a 8', rest:'03:00'},
-      {name:'Legpress horizontal unilateral', series:'3 T', reps:'10 a 12 / 2 de 8 a 10', rest:'02:30'},
-      {name:'Stiff halter', series:'2 P / 2 T', reps:'2 de 4 a 6 / 8 a 10 / 6 a 8', rest:'03:00', method:'P.C'},
-      {name:'Mesa flexora', series:'3 T', reps:'10 a 12 / 2 de 8 a 10 / rest-pause', rest:'01:30', method:'P.C — última série em rest-pause: 10 reps · 10s · 5 reps · 10s · 5 reps'},
-      {name:'Extensora', series:'3 T', reps:'10 a 12 / 2 de 8 a 10', rest:'01:30', method:'P.C'}
+      {name:'Abdutora', series:'1 A / 1 P / 3 T', reps:'12 a 15 / 4 a 6 / 10 a 12 / 2 de 8 a 10', rest:'01:30', method:'P.C'},
+      {name:'Elevação pélvica máquina', series:'1 A / 1 P / 3 T', reps:'12 a 15 / 4 a 6 / 8 a 10 / 2 de 6 a 8', rest:'03:00', method:'P.C'},
+      {name:'Búlgaro halter', series:'3 T', reps:'10 a 12 / 2 de 8 a 10', rest:'02:30', method:'P.C'},
+      {name:'Extensão de quadril na polia', series:'4 T', reps:'2 de 10 a 12 / 2 de 8 a 10', rest:'03:00', method:'P.C'},
+      {name:'Mesa flexora', series:'3 T', reps:'10 a 12 / 8 a 10 / rest-pause', rest:'01:30', method:'P.C — última série em rest-pause: 10 reps · 10s · 5 reps · 10s · 5 reps'},
+      {name:'Flexora em pé unilateral', series:'3 T', reps:'2 de 8 a 10 / 6 a 8', rest:'01:30', method:'P.C'}
     ]}
   };
 
+  // Ficha antiga (até 17/12/2026): só os nomes, pra migrar o histórico de cargas pela troca de ficha.
+  var OLD_PLAN_NAMES = {
+    A:['Puxada aberta pegada pronada','Remada curvada barra livre','Supino inclinado máquina','Crucifixo reto máquina','Desenvolvimento halter','Elevação lateral cross over polia','Tríceps corda cross over'],
+    B:['Adutora','Agachamento smith ou hack','Legpress','Extensora','Búlgaro halter','Cadeira flexora'],
+    C:['Puxada triângulo','Remada máquina pegada neutra unilateral','Remada máquina pegada aberta','Pulldown barra cross over','Rosca scott máquina','Rosca martelo corda cross over','Crucifixo invertido máquina'],
+    D:['Supino reto barra livre','Crucifixo inclinado halter','Cross over polia alta','Paralela livre','Elevação frontal corda cross','Elevação lateral halter','Tríceps testa barra'],
+    E:['Abdutora','Elevação pélvica máquina ou barra livre','Legpress horizontal unilateral','Stiff halter','Mesa flexora','Extensora']
+  };
+  var PLAN_VERSION = 2;
+
   var EXTRA = {
     abdomen: {label:'Abdômen & panturrilha', detail:'1 exercício, 5 séries. Pode ser feito em dia de folga.', target:2},
-    cardio: {label:'Cardio', detail:'30 min de bike ou esteira inclinada, em jejum ou pós-treino.', target:4}
+    cardio: {label:'Cardio', detail:'30 min de bike ou esteira inclinada, 5x na semana, em jejum ou pós-treino.', target:5}
   };
 
   var STORE_KEY = 'plano-de-treino-v1';
@@ -490,7 +497,30 @@
     return base;
   }
   var state = loadState();
+  migratePlan();
   function save(){ localStorage.setItem(STORE_KEY, JSON.stringify(state)); }
+
+  // Troca de ficha: o histórico guarda o exercício pela posição (dia + índice).
+  // Quem continua com o mesmo nome no mesmo dia leva a carga junto; o resto vai pro arquivo.
+  function migratePlan(){
+    if(state.planVersion === PLAN_VERSION) return;
+    var norm = function(n){ return n.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]/g,''); };
+    var kept = [], archived = state.historyArchive || [];
+    state.history.forEach(function(h){
+      var oldName = (OLD_PLAN_NAMES[h.day]||[])[h.exIdx];
+      var newIdx = -1;
+      if(oldName && DAYS[h.day]){
+        DAYS[h.day].exercises.forEach(function(ex, i){ if(newIdx<0 && norm(ex.name)===norm(oldName)) newIdx = i; });
+      }
+      if(newIdx >= 0){ h.exIdx = newIdx; kept.push(h); }
+      else { h.name = oldName || ''; archived.push(h); }
+    });
+    state.history = kept;
+    state.historyArchive = archived;
+    state.sets = {};
+    state.planVersion = PLAN_VERSION;
+    localStorage.setItem(STORE_KEY, JSON.stringify(state));
+  }
 
   function expandMethod(m){
     return m.replace(/^P\.C\b/, 'Progressão de carga');
